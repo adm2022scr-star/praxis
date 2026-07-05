@@ -1,0 +1,20 @@
+{
+  "titulo": "Nuestros Servicios",
+  "subtitulo": "Soluciones integrales para fortalecer cada área de tu administración municipal y empresarial.",
+  "servicios": [
+    { "icon": "📋", "title": "Planes de Desarrollo Municipal", "desc": "Elaboración de planes estratégicos alineados a la normatividad y a las prioridades reales del municipio, con objetivos claros y medibles." },
+    { "icon": "🛡️", "title": "Bandos de Policía y Gobierno", "desc": "Redacción y actualización del marco normativo que ordena la convivencia y la vida en comunidad conforme a la ley." },
+    { "icon": "📝", "title": "Manuales Administrativos", "desc": "Manuales de organización y de procedimientos que ordenan, profesionalizan y hacen más eficiente la operación institucional." },
+    { "icon": "📰", "title": "Gacetas Municipales", "desc": "Diseño, integración y publicación de gacetas oficiales, garantizando la difusión legal de los actos de gobierno." },
+    { "icon": "👥", "title": "Asesoría Técnica y Capacitación", "desc": "Formación y acompañamiento continuo al personal para fortalecer las capacidades del equipo de gobierno." },
+    { "icon": "📄", "title": "Documentos de la Secretaría General", "desc": "Elaboración de documentos oficiales, actas y acuerdos con validez jurídica para la Secretaría General." },
+    { "icon": "🎨", "title": "Identidad Institucional", "desc": "Generación de imagen, manuales de marca y lineamientos de identidad para una comunicación institucional coherente." },
+    { "icon": "🌐", "title": "Páginas Web Institucionales", "desc": "Desarrollo de sitios web modernos, accesibles y transparentes, enfocados en la comunicación con la ciudadanía." }
+  ],
+  "proceso": [
+    { "n": "1", "title": "Diagnóstico", "desc": "Analizamos la situación actual y el marco normativo vigente." },
+    { "n": "2", "title": "Planeación", "desc": "Diseñamos una estrategia y plan de trabajo a la medida." },
+    { "n": "3", "title": "Ejecución", "desc": "Elaboramos los instrumentos acompañando a tu equipo." },
+    { "n": "4", "title": "Resultados", "desc": "Entregamos productos con validez legal y damos seguimiento." }
+  ]
+}

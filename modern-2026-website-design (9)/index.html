@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PRAXIS Consultoría Municipal y Empresarial — Planificamos hoy, transformamos mañana. Consultoría, planeación y soluciones a la medida para municipios y empresas en Oaxaca, México." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>PRAXIS · Consultoría Municipal y Empresarial</title>
+    <!-- Netlify Identity: sistema de login para el panel /admin -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  </head>
+  <body>
+    <!-- Formulario oculto "blueprint" para que Netlify Forms lo detecte al construir.
+         El formulario real está en React; este solo registra los campos. -->
+    <form name="cotizacion-praxis" netlify netlify-honeypot="campo-trampa" hidden>
+      <input type="text" name="nombre" />
+      <input type="text" name="organizacion" />
+      <input type="email" name="email" />
+      <input type="tel" name="telefono" />
+      <input type="text" name="servicio" />
+      <input type="text" name="origen" />
+      <textarea name="mensaje"></textarea>
+      <input type="text" name="campo-trampa" />
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Redirige al panel después de confirmar invitación por correo -->
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

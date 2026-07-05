@@ -1,0 +1,15 @@
+# Configuración de Netlify para PRAXIS Consultoría Municipal y Empresarial
+
+[build]
+  # Comando que construye el sitio
+  command = "npm run build"
+  # Carpeta que Netlify publica
+  publish = "dist"
+
+# Redirección para aplicaciones de una sola página (SPA / React Router).
+# Hace que CUALQUIER dirección muestre el index.html y React maneje la ruta.
+# Así se soluciona el error "Page not found" al entrar directo o recargar.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,25 @@
+{
+  "titulo": "Quiénes Somos",
+  "subtitulo": "Transformando municipios y empresas hacia el futuro",
+  "historia_titulo": "Nuestra Historia",
+  "historia_texto": "PRAXIS Consultoría Municipal y Empresarial nació con la convicción de que los gobiernos municipales y las empresas merecen consultoría de primer nivel. Acompañamos a las administraciones en la elaboración de instrumentos normativos, planeación estratégica y fortalecimiento institucional. Combinamos experiencia jurídica, metodología y una genuina vocación de servicio para lograr transformaciones reales y duraderas.",
+  "historia_stats": [
+    { "icon": "🏛️", "value": "10+", "label": "Años de experiencia" },
+    { "icon": "🤝", "value": "2+", "label": "Municipios atendidos" },
+    { "icon": "📊", "value": "100%", "label": "Compromiso legal" }
+  ],
+  "mision": "Fortalecer la gestión de los gobiernos municipales y las empresas mediante soluciones a la medida, éticas y eficientes, que generen mejores resultados para la comunidad.",
+  "vision": "Ser la firma de consultoría municipal y empresarial de referencia, reconocida por su profesionalismo, innovación y compromiso con el desarrollo institucional.",
+  "valores": [
+    { "icon": "💡", "title": "Innovación", "desc": "Aplicamos ideas y herramientas modernas a la gestión pública y empresarial." },
+    { "icon": "🤝", "title": "Compromiso", "desc": "Nos involucramos con los resultados de cada municipio y empresa." },
+    { "icon": "🔍", "title": "Transparencia", "desc": "Actuamos con ética, claridad y apego a la legalidad." },
+    { "icon": "⭐", "title": "Excelencia", "desc": "Entregamos productos de la más alta calidad profesional." },
+    { "icon": "👥", "title": "Colaboración", "desc": "Trabajamos de la mano con los equipos de gobierno y de las empresas." },
+    { "icon": "🌍", "title": "Impacto Social", "desc": "Buscamos generar valor real para las comunidades." }
+  ],
+  "equipo": [
+    { "name": "Lic. Saúl Elías Loaeza Jiménez", "role": "Fundador · Consultor · Cel. 220 114 4643", "initials": "SL" },
+    { "name": "Lic. Mario Hernández García", "role": "Fundador · Consultor · Cel. 951 579 5735", "initials": "MH" }
+  ]
+}

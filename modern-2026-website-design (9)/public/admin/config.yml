@@ -1,0 +1,160 @@
+# ===========================================================================
+# CONFIGURACIÓN DEL PANEL DE ADMINISTRACIÓN (Decap CMS)
+# ---------------------------------------------------------------------------
+# Este archivo define QUÉ puedes editar desde el panel /admin.
+# Los textos de "label" son los que verás en el panel (en español).
+# ===========================================================================
+
+backend:
+  name: git-gateway
+  branch: main # rama de tu repositorio (normalmente "main")
+
+# Carpeta donde se guardan las imágenes que subas desde el panel
+media_folder: "public/images"
+public_folder: "/images"
+
+# Idioma del panel
+locale: "es"
+
+collections:
+  # -----------------------------------------------------------------------
+  # PÁGINA DE INICIO
+  # -----------------------------------------------------------------------
+  - name: "inicio"
+    label: "🏠 Página de Inicio"
+    files:
+      - name: "home"
+        label: "Contenido del Inicio"
+        file: "public/content/home.json"
+        fields:
+          - { label: "Título línea 1", name: "hero_linea1", widget: "string" }
+          - { label: "Palabra destacada (dorada)", name: "hero_destacado", widget: "string" }
+          - { label: "Título línea 2", name: "hero_linea2", widget: "string" }
+          - { label: "Descripción principal", name: "hero_descripcion", widget: "text" }
+          - { label: "Imagen principal (ciudad)", name: "hero_imagen", widget: "image" }
+          - { label: "Título de la sección Servicios", name: "servicios_titulo", widget: "string" }
+          - label: "Servicios (6 recuadros)"
+            name: "servicios"
+            widget: "list"
+            fields:
+              - { label: "Ícono (emoji)", name: "icon", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descripción", name: "desc", widget: "text" }
+          - label: "Estadísticas"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Ícono (emoji)", name: "icon", widget: "string" }
+              - { label: "Número", name: "value", widget: "string" }
+              - { label: "Etiqueta", name: "label", widget: "string" }
+          - label: "Clientes (municipios)"
+            name: "clientes"
+            widget: "list"
+            fields:
+              - { label: "Nombre", name: "name", widget: "string" }
+              - { label: "Texto pequeño", name: "sub", widget: "string", required: false }
+          - label: "Testimonios"
+            name: "testimonios"
+            widget: "list"
+            fields:
+              - { label: "Testimonio", name: "quote", widget: "text" }
+              - { label: "Nombre", name: "name", widget: "string" }
+              - { label: "Cargo", name: "role", widget: "string" }
+          - label: "Artículos / Blog"
+            name: "articulos"
+            widget: "list"
+            fields:
+              - { label: "Identificador URL (sin espacios, ej. mi-articulo)", name: "slug", widget: "string" }
+              - { label: "Imagen", name: "img", widget: "image" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Fecha", name: "date", widget: "string" }
+              - { label: "Categoría", name: "tag", widget: "string" }
+              - { label: "Resumen (se muestra en la tarjeta)", name: "excerpt", widget: "text" }
+              - { label: "Contenido completo del artículo", name: "content", widget: "text", hint: "Usa '## ' para subtítulos y '- ' para viñetas. Separa párrafos con una línea en blanco." }
+
+  # -----------------------------------------------------------------------
+  # PÁGINA NOSOTROS
+  # -----------------------------------------------------------------------
+  - name: "nosotros"
+    label: "👥 Página Nosotros"
+    files:
+      - name: "about"
+        label: "Contenido de Nosotros"
+        file: "public/content/about.json"
+        fields:
+          - { label: "Título del banner", name: "titulo", widget: "string" }
+          - { label: "Subtítulo del banner", name: "subtitulo", widget: "string" }
+          - { label: "Título Historia", name: "historia_titulo", widget: "string" }
+          - { label: "Texto de la Historia", name: "historia_texto", widget: "text" }
+          - label: "Estadísticas de Historia"
+            name: "historia_stats"
+            widget: "list"
+            fields:
+              - { label: "Ícono (emoji)", name: "icon", widget: "string" }
+              - { label: "Número", name: "value", widget: "string" }
+              - { label: "Etiqueta", name: "label", widget: "string" }
+          - { label: "Texto de Misión", name: "mision", widget: "text" }
+          - { label: "Texto de Visión", name: "vision", widget: "text" }
+          - label: "Valores"
+            name: "valores"
+            widget: "list"
+            fields:
+              - { label: "Ícono (emoji)", name: "icon", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descripción", name: "desc", widget: "text" }
+          - label: "Equipo"
+            name: "equipo"
+            widget: "list"
+            fields:
+              - { label: "Nombre", name: "name", widget: "string" }
+              - { label: "Cargo", name: "role", widget: "string" }
+              - { label: "Iniciales", name: "initials", widget: "string" }
+
+  # -----------------------------------------------------------------------
+  # PÁGINA SERVICIOS
+  # -----------------------------------------------------------------------
+  - name: "servicios"
+    label: "🛠️ Página Servicios"
+    files:
+      - name: "services"
+        label: "Contenido de Servicios"
+        file: "public/content/services.json"
+        fields:
+          - { label: "Título del banner", name: "titulo", widget: "string" }
+          - { label: "Subtítulo del banner", name: "subtitulo", widget: "text" }
+          - label: "Servicios (8 tarjetas)"
+            name: "servicios"
+            widget: "list"
+            fields:
+              - { label: "Ícono (emoji)", name: "icon", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descripción", name: "desc", widget: "text" }
+          - label: "Proceso (4 pasos)"
+            name: "proceso"
+            widget: "list"
+            fields:
+              - { label: "Número", name: "n", widget: "string" }
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Descripción", name: "desc", widget: "text" }
+
+  # -----------------------------------------------------------------------
+  # DATOS GENERALES (contacto, footer, redes)
+  # -----------------------------------------------------------------------
+  - name: "general"
+    label: "⚙️ Datos Generales / Contacto"
+    files:
+      - name: "general"
+        label: "Contacto y Pie de Página"
+        file: "public/content/general.json"
+        fields:
+          - { label: "Descripción del pie de página", name: "descripcion", widget: "text" }
+          - { label: "Teléfono 1 (visible)", name: "telefono", widget: "string" }
+          - { label: "Teléfono 1 (para llamar, ej. +5233...)", name: "telefono_link", widget: "string" }
+          - { label: "Teléfono 2 (visible)", name: "telefono2", widget: "string", required: false }
+          - { label: "Teléfono 2 (para llamar, ej. +5233...)", name: "telefono2_link", widget: "string", required: false }
+          - { label: "Correo electrónico", name: "correo", widget: "string" }
+          - { label: "Dirección", name: "direccion", widget: "text" }
+          - { label: "Horario", name: "horario", widget: "string" }
+          - { label: "Enlace Facebook", name: "facebook", widget: "string", required: false }
+          - { label: "Enlace LinkedIn", name: "linkedin", widget: "string", required: false }
+          - { label: "Enlace YouTube", name: "youtube", widget: "string", required: false }

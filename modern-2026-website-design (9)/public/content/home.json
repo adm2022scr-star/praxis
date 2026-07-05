@@ -1,0 +1,49 @@
+{
+  "hero_linea1": "PLANIFICAMOS HOY,",
+  "hero_destacado": "TRANSFORMAMOS",
+  "hero_linea2": "MAÑANA",
+  "hero_descripcion": "Consultoría especializada para gobiernos, municipios y empresas que buscan eficiencia, transparencia y mejores resultados para su comunidad.",
+  "hero_imagen": "/images/hero-city.jpg",
+  "servicios_titulo": "Soluciones integrales para tu municipio o empresa",
+  "servicios": [
+    { "icon": "📋", "title": "Planes de Desarrollo Municipal", "desc": "Elaboración de planes estratégicos alineados a las necesidades de tu municipio." },
+    { "icon": "🛡️", "title": "Seguridad y Gobierno", "desc": "Elaboración de bandos de policía, gobierno y estrategias para una gestión eficiente." },
+    { "icon": "📝", "title": "Manuales Administrativos", "desc": "Diseñamos manuales que optimizan procesos y mejoran la operación institucional." },
+    { "icon": "👥", "title": "Capacitación y Asesoría", "desc": "Asesoría técnica y capacitación para fortalecer las capacidades de tu equipo." },
+    { "icon": "📄", "title": "Documentos Institucionales", "desc": "Elaboración de documentos oficiales que garantizan transparencia y cumplimiento." },
+    { "icon": "🌐", "title": "Páginas Web Institucionales", "desc": "Desarrollo de sitios web modernos, accesibles y enfocados en la comunicación ciudadana." }
+  ],
+  "stats": [
+    { "icon": "👥", "value": "2+", "label": "Municipios asesorados" },
+    { "icon": "📈", "value": "100%", "label": "Compromiso legal" },
+    { "icon": "🛡️", "value": "10+", "label": "Años de experiencia" }
+  ],
+  "clientes": [
+    { "name": "San Sebastián Coatlán", "sub": "Municipio de" },
+    { "name": "Santa María Lachixío", "sub": "Municipio de" }
+  ],
+  "testimonios": [
+    { "quote": "PRAXIS nos acompañó en la elaboración de nuestros instrumentos normativos con profesionalismo y resultados claros.", "name": "Autoridad Municipal", "role": "San Sebastián Coatlán" },
+    { "quote": "El equipo de PRAXIS fortaleció nuestra gestión con asesoría técnica y documentos oficiales de calidad.", "name": "Autoridad Municipal", "role": "Santa María Lachixío" }
+  ],
+  "articulos": [
+    {
+      "slug": "plan-de-desarrollo-municipal",
+      "img": "/images/article-1.jpg",
+      "title": "¿Qué es un Plan de Desarrollo Municipal y por qué es clave?",
+      "date": "Junio 5, 2024",
+      "tag": "Planificación",
+      "excerpt": "Conoce los elementos esenciales para construir un plan efectivo y alineado a tu comunidad.",
+      "content": "El Plan de Desarrollo Municipal (PDM) es el instrumento rector de la administración pública municipal. En él se establecen los objetivos, estrategias y líneas de acción que guiarán el trabajo del gobierno durante todo su periodo.\n\n## ¿Por qué es tan importante?\n\nUn buen Plan de Desarrollo Municipal permite ordenar las prioridades, distribuir de manera eficiente los recursos y rendir cuentas a la ciudadanía. Sin él, la administración corre el riesgo de improvisar y desperdiciar recursos públicos.\n\n## Elementos esenciales de un PDM\n\nUn Plan de Desarrollo Municipal sólido debe contener al menos:\n\n- Un diagnóstico claro de la situación actual del municipio.\n- Objetivos medibles y alcanzables.\n- Estrategias y líneas de acción concretas.\n- Indicadores de seguimiento y evaluación.\n- Alineación con los planes estatal y nacional de desarrollo.\n\n## El acompañamiento de PRAXIS\n\nEn PRAXIS Consultoría Municipal y Empresarial acompañamos a los ayuntamientos en cada etapa: desde el diagnóstico participativo hasta la publicación del plan, garantizando que cumpla con la normatividad vigente y que responda a las verdaderas necesidades de la comunidad.\n\nUn plan bien elaborado no es solo un requisito legal: es la hoja de ruta que permite transformar un municipio y generar mejores resultados para su gente."
+    },
+    {
+      "slug": "claves-gestion-publica",
+      "img": "/images/article-2.jpg",
+      "title": "5 claves para mejorar la gestión pública en tu municipio",
+      "date": "Mayo 20, 2024",
+      "tag": "Gestión",
+      "excerpt": "Estrategias prácticas que generan impacto real en la administración pública municipal.",
+      "content": "Mejorar la gestión pública no siempre requiere grandes presupuestos. Muchas veces, pequeños cambios en la organización y en los procesos generan un impacto enorme en la calidad de los servicios que recibe la ciudadanía.\n\n## 1. Planeación estratégica\n\nTodo comienza con un plan claro. Definir objetivos, metas e indicadores permite que cada área del gobierno sepa hacia dónde se dirige y cómo se medirá su desempeño.\n\n## 2. Marco normativo actualizado\n\nContar con bandos de policía y gobierno, reglamentos y manuales administrativos vigentes evita conflictos legales y ordena la operación diaria del ayuntamiento.\n\n## 3. Profesionalización del personal\n\nLa capacitación continua del equipo de trabajo fortalece las capacidades institucionales y mejora la atención a la ciudadanía.\n\n## 4. Transparencia y rendición de cuentas\n\nPublicar información de manera clara y accesible genera confianza y cumple con las obligaciones legales de transparencia.\n\n## 5. Uso de tecnología\n\nDesde páginas web institucionales hasta sistemas de gestión, la tecnología permite hacer más con menos y acercar el gobierno a la gente.\n\n## Conclusión\n\nEn PRAXIS ayudamos a los municipios a implementar estas cinco claves de forma ordenada y a la medida, generando una gestión más eficiente y mejores resultados para la comunidad."
+    }
+  ]
+}
